@@ -2,7 +2,7 @@
 
 A hiring operations platform for job intake, candidate tracking, interview coordination, offers, and onboarding.
 
-**Status:** Functional portfolio MVP scaffold with tenant-scoped records, account registration/login, configurable workflow transitions, related records, activity history, dashboard metrics, and responsive web UI. It is not represented as a hardened enterprise production service.
+**Status:** Functional MVP with tenant-scoped records, account registration/login, configurable workflow transitions, related records, activity history, dashboard metrics, and responsive web UI. It is not represented as a hardened enterprise production service.
 
 ## Product scope
 
@@ -97,6 +97,6 @@ bash scripts/push-to-github.sh https://github.com/YOUR_USERNAME/Fountain.git
 
 The domain tool is implemented in a dedicated FastAPI service under `python-service/`. The NestJS API authenticates the user and forwards the validated tool request to that private service.
 
-## Reference and independence
+## Project independence
 
-Reference product: https://www.fountain.com/. This repository is an independent portfolio implementation of similar problem areas and workflows. It is not affiliated with, endorsed by, or a copy of the reference company. No proprietary source code, logo, or private assets are included.
+This codebase is developed independently and is not affiliated with or endorsed by any third-party company. It uses its own implementation and does not include third-party proprietary source code, logos, or private assets.

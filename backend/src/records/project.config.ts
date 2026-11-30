@@ -1,0 +1,26 @@
+export const project = {
+  name: "Fountain",
+  tagline: "Frontline hiring workflows from application to first shift.",
+  description: "An independent frontline recruitment MVP for job intake, candidate pipelines, resume parsing, candidate-fit signals, interview coordination, offers, and onboarding.",
+  entity: "Candidate",
+  plural: "Candidates",
+  statuses: ["new", "screening", "interview", "offer", "hired", "rejected"],
+  defaultStatus: "new",
+  actions: [
+    { key: "screen", label: "Screen", status: "screening" },
+    { key: "schedule_interview", label: "Schedule Interview", status: "interview" },
+    { key: "make_offer", label: "Make Offer", status: "offer" },
+    { key: "hire", label: "Hire", status: "hired" },
+    { key: "reject", label: "Reject", status: "rejected" },
+  ],
+  fields: [
+    { key: "email", label: "Email", type: "email" },
+    { key: "phone", label: "Phone", type: "text" },
+    { key: "targetRole", label: "Target role", type: "text" },
+    { key: "experienceYears", label: "Experience (years)", type: "number" },
+    { key: "source", label: "Source", type: "text" },
+    { key: "rating", label: "Candidate rating", type: "number" },
+  ],
+  children: ["Job postings", "Applications", "Interviews", "Onboarding tasks"],
+  delegate: "candidate",
+} as const;
